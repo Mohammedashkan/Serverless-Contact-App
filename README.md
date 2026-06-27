@@ -73,8 +73,8 @@ Each submission is stored as one item with a unique partition key:
 ```json
 {
   "message_id": "1719345600123",
-  "first_name": "Ashkan",
-  "last_name": "Zubair",
+  "first_name": "Mohamed",
+  "last_name": "Ashkan",
   "email": "ashkan@example.com",
   "message": "Hello from the serverless form!",
   "submitted_at": "2026-06-25 19:45:01"
